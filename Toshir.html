@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toshiro TV - Anime WhatsApp Channel</title>
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    color: white;
+    text-align: center;
+}
+
+header {
+    background-color: #ff6f61;
+    padding: 30px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 30px;
+    background-color: rgba(0,0,0,0.3);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #ffd700;
+    margin-bottom: 15px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    font-size: 18px;
+}
+
+li {
+    margin: 10px 0;
+}
+
+button {
+    background-color: #25D366;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Welcome to Toshiro TV!</h1>
+    <p>Your ultimate Anime WhatsApp Channel 🎬</p>
+</header>
+
+<main>
+    <section>
+        <h2>About Toshiro TV</h2>
+        <p>Toshiro TV is your go-to anime hub where you can get:</p>
+        <ul>
+            <li>✅ Latest Anime Episodes</li>
+            <li>✅ Anime News & Updates</li>
+            <li>✅ Fun Anime Bots & Games</li>
+            <li>✅ Anime Recommendations & Discussions</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Chat with Us on WhatsApp</h2>
+        <p>Click the button below to start chatting with Toshiro TV's WhatsApp bot:</p>
+        <button onclick="openWhatsApp()">💬 Chat Now</button>
+    </section>
+</main>
+
+<script>
+// Replace '+2349120279788' with your WhatsApp number including country code
+const botNumber = "+2349120279788";
+
+function openWhatsApp() {
+    const message = encodeURIComponent("Hi! I want to explore Toshiro TV.");
+    const url = `https://wa.me/${+2349120279788}?text=${message}`;
+    window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
